@@ -1,0 +1,14 @@
+[
+  {
+    "nombre": "Zapatillas Modelo X",
+    "url": "https://www.tu-tienda-de-ejemplo.com/producto-zapatillas",
+    "selector_precio": "",
+    "precio_objetivo": 50.0
+  },
+  {
+    "nombre": "Monitor 27 pulgadas",
+    "url": "https://www.tu-tienda-de-ejemplo.com/monitor-27",
+    "selector_precio": ".price-final",
+    "precio_objetivo": 199.90
+  }
+]

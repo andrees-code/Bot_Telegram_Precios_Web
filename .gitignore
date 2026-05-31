@@ -1,0 +1,21 @@
+# Entornos virtuales
+venv/
+env/
+.env
+
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+
+# Bases de datos y configuraciones con información sensible o local
+precios.db
+config.json
+products.json
+
+# Logs
+*.log
+bot_scheduler.log
+
+# Otros
+.vscode/
+.idea/
